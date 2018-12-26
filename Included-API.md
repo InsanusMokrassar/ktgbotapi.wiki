@@ -2,8 +2,8 @@ This page will contain information about included API of [TelegramBotsAPI](https
 
 # Getting updates
 
-* [ ] Update
-* [ ] getUpdates
+* [X] Update
+* [X] getUpdates
 * [ ] setWebhook
 * [ ] deleteWebhook
 * [ ] getWebhookInfo
@@ -12,114 +12,122 @@ This page will contain information about included API of [TelegramBotsAPI](https
 
 # Available types
 
-* [ ] User
-* [ ] Chat
-* [ ] Message
-* [ ] MessageEntity
-* [ ] PhotoSize
-* [ ] Audio
-* [ ] Document
-* [ ] Video
-* [ ] Animation
-* [ ] Voice
-* [ ] VideoNote
-* [ ] Contact
-* [ ] Location
-* [ ] Venue
-* [ ] UserProfilePhotos
-* [ ] File
-* [ ] ReplyKeyboardMarkup
-* [ ] KeyboardButton
-* [ ] ReplyKeyboardRemove
-* [ ] InlineKeyboardMarkup
-* [ ] InlineKeyboardButton
-* [ ] CallbackQuery
-* [ ] ForceReply
-* [ ] ChatPhoto
-* [ ] ChatMember
-* [ ] ResponseParameters
-* [ ] InputMedia
-* [ ] InputMediaPhoto
-* [ ] InputMediaVideo
-* [ ] InputMediaAnimation
-* [ ] InputMediaAudio
-* [ ] InputMediaDocument
-* [ ] InputFile
-* [ ] Sending files
+* [X] User
+* [X] Chat
+* [X] Message
+* [X] MessageEntity
+* [X] PhotoSize
+* [X] Audio
+* [X] Document
+* [X] Video
+* [X] Animation
+* [X] Voice
+* [X] VideoNote
+* [X] Contact
+* [X] Location
+* [X] Venue
+* [X] UserProfilePhotos
+* [X] File
+* [X] ReplyKeyboardMarkup
+* [X] KeyboardButton
+* [X] ReplyKeyboardRemove
+* [X] InlineKeyboardMarkup
+* [X] InlineKeyboardButton
+* [X] CallbackQuery
+* [X] ForceReply
+* [X] ChatPhoto
+* [X] ChatMember
+* [X] ResponseParameters
+* [X] InputMedia
+* [X] InputMediaPhoto
+* [X] InputMediaVideo
+* [X] InputMediaAnimation
+* [X] InputMediaAudio
+* [X] InputMediaDocument
+* [X] InputFile
+* [X] Sending files
 
 
 # Available methods
 
-* [ ] getMe
-* [ ] sendMessage
-* [ ] Formatting options
-* [ ] forwardMessage
-* [ ] sendPhoto
-* [ ] sendAudio
-* [ ] sendDocument
-* [ ] sendVideo
-* [ ] sendAnimation
-* [ ] sendVoice
-* [ ] sendVideoNote
-* [ ] sendMediaGroup
-* [ ] sendLocation
-* [ ] editMessageLiveLocation
-* [ ] stopMessageLiveLocation
-* [ ] sendVenue
-* [ ] sendContact
-* [ ] sendChatAction
-* [ ] getUserProfilePhotos
-* [ ] getFile
-* [ ] kickChatMember
-* [ ] unbanChatMember
-* [ ] restrictChatMember
-* [ ] promoteChatMember
-* [ ] exportChatInviteLink
-* [ ] setChatPhoto
-* [ ] deleteChatPhoto
-* [ ] setChatTitle
-* [ ] setChatDescription
-* [ ] pinChatMessage
-* [ ] unpinChatMessage
-* [ ] leaveChat
-* [ ] getChat
-* [ ] getChatAdministrators
-* [ ] getChatMembersCount
-* [ ] getChatMember
-* [ ] setChatStickerSet
-* [ ] deleteChatStickerSet
-* [ ] answerCallbackQuery
+* [X] getMe
+* [X] sendMessage
+* [X] Formatting options
+* [X] forwardMessage
+* [X] sendPhoto
+* [X] sendAudio
+* [X] sendDocument
+* [X] sendVideo
+* [X] sendAnimation
+* [X] sendVoice
+* [X] sendVideoNote
+* [X] sendMediaGroup
+* [X] sendLocation
+* [X] editMessageLiveLocation
+* [X] stopMessageLiveLocation
+* [X] sendVenue
+* [X] sendContact
+* [X] sendChatAction
+* [X] getUserProfilePhotos
+* [X] getFile
+* [X] kickChatMember
+* [X] unbanChatMember
+* [X] restrictChatMember
+* [X] promoteChatMember
+* [X] exportChatInviteLink
+* [X] setChatPhoto
+* [X] deleteChatPhoto
+* [X] setChatTitle
+* [X] setChatDescription
+* [X] pinChatMessage
+* [X] unpinChatMessage
+* [X] leaveChat
+* [X] getChat
+* [X] getChatAdministrators
+* [X] getChatMembersCount
+* [X] getChatMember
+* [X] setChatStickerSet
+* [X] deleteChatStickerSet
+* [X] answerCallbackQuery
 
 
 # Updating messages
 
-* [ ] editMessageText
-* [ ] editMessageCaption
-* [ ] editMessageMedia
-* [ ] editMessageReplyMarkup
-* [ ] deleteMessage
+* [X] editMessageText
+* [X] editMessageCaption
+* [X] editMessageMedia
+* [X] editMessageReplyMarkup
+* [X] deleteMessage
 
 
 # Stickers
 
-* [ ] Sticker
-* [ ] StickerSet
-* [ ] MaskPosition
-* [ ] sendSticker
-* [ ] getStickerSet
-* [ ] uploadStickerFile
-* [ ] createNewStickerSet
-* [ ] addStickerToSet
-* [ ] setStickerPositionInSet
-* [ ] deleteStickerFromSet
+* [X] Sticker
+* [X] StickerSet
+* [X] MaskPosition
+* [X] sendSticker
+* [X] getStickerSet
+* [X] uploadStickerFile
+* [X] createNewStickerSet
+* [X] addStickerToSet
+* [X] setStickerPositionInSet
+* [X] deleteStickerFromSet
 
 
 # Inline mode
 
-* [ ] InlineQuery
+* [X] InlineQuery
+* [ ] InputMessageContent
+* [ ] InputTextMessageContent
+* [ ] InputLocationMessageContent
+* [ ] InputVenueMessageContent
+* [ ] InputContactMessageContent
+* [X] ChosenInlineResult
 * [ ] answerInlineQuery
-* [ ] InlineQueryResult
-* [ ] InlineQueryResultArticle
+
+## InlineQueryResult
+
+* [X] InlineQueryResultArticle
 * [ ] InlineQueryResultPhoto
 * [ ] InlineQueryResultGif
 * [ ] InlineQueryResultMpeg4Gif
@@ -130,7 +138,7 @@ This page will contain information about included API of [TelegramBotsAPI](https
 * [ ] InlineQueryResultLocation
 * [ ] InlineQueryResultVenue
 * [ ] InlineQueryResultContact
-* [ ] InlineQueryResultGame
+* [X] InlineQueryResultGame
 * [ ] InlineQueryResultCachedPhoto
 * [ ] InlineQueryResultCachedGif
 * [ ] InlineQueryResultCachedMpeg4Gif
@@ -139,27 +147,21 @@ This page will contain information about included API of [TelegramBotsAPI](https
 * [ ] InlineQueryResultCachedVideo
 * [ ] InlineQueryResultCachedVoice
 * [ ] InlineQueryResultCachedAudio
-* [ ] InputMessageContent
-* [ ] InputTextMessageContent
-* [ ] InputLocationMessageContent
-* [ ] InputVenueMessageContent
-* [ ] InputContactMessageContent
-* [ ] ChosenInlineResult
 
 
 # Payments
 
-* [ ] sendInvoice
-* [ ] answerShippingQuery
-* [ ] answerPreCheckoutQuery
-* [ ] LabeledPrice
-* [ ] Invoice
-* [ ] ShippingAddress
-* [ ] OrderInfo
-* [ ] ShippingOption
-* [ ] SuccessfulPayment
-* [ ] ShippingQuery
-* [ ] PreCheckoutQuery
+* [X] sendInvoice
+* [X] answerShippingQuery
+* [X] answerPreCheckoutQuery
+* [X] LabeledPrice
+* [X] Invoice
+* [X] ShippingAddress
+* [X] OrderInfo
+* [X] ShippingOption
+* [X] SuccessfulPayment
+* [X] ShippingQuery
+* [X] PreCheckoutQuery
 
 
 # Telegram Passport
@@ -183,9 +185,9 @@ This page will contain information about included API of [TelegramBotsAPI](https
 
 # Games
 
-* [ ] sendGame
-* [ ] Game
-* [ ] CallbackGame
-* [ ] setGameScore
-* [ ] getGameHighScores
-* [ ] GameHighScore
+* [X] sendGame
+* [X] Game
+* [X] CallbackGame
+* [X] setGameScore
+* [X] getGameHighScores
+* [X] GameHighScore
