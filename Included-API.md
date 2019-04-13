@@ -4,10 +4,10 @@ This page will contain information about included API of [TelegramBotsAPI](https
 
 * [X] Update
 * [X] getUpdates
-* [ ] setWebhook
-* [ ] deleteWebhook
-* [ ] getWebhookInfo
-* [ ] WebhookInfo
+* [X] setWebhook
+* [X] deleteWebhook
+* [X] getWebhookInfo
+* [X] WebhookInfo
 
 
 # Available types
@@ -117,36 +117,36 @@ This page will contain information about included API of [TelegramBotsAPI](https
 # Inline mode
 
 * [X] InlineQuery
-* [ ] InputMessageContent
-* [ ] InputTextMessageContent
-* [ ] InputLocationMessageContent
-* [ ] InputVenueMessageContent
-* [ ] InputContactMessageContent
+* [X] InputMessageContent
+* [X] InputTextMessageContent
+* [X] InputLocationMessageContent
+* [X] InputVenueMessageContent
+* [X] InputContactMessageContent
 * [X] ChosenInlineResult
-* [ ] answerInlineQuery
+* [X] answerInlineQuery
 
 ## InlineQueryResult
 
 * [X] InlineQueryResultArticle
-* [ ] InlineQueryResultPhoto
-* [ ] InlineQueryResultGif
-* [ ] InlineQueryResultMpeg4Gif
-* [ ] InlineQueryResultVideo
-* [ ] InlineQueryResultAudio
-* [ ] InlineQueryResultVoice
-* [ ] InlineQueryResultDocument
-* [ ] InlineQueryResultLocation
-* [ ] InlineQueryResultVenue
-* [ ] InlineQueryResultContact
+* [X] InlineQueryResultPhoto
+* [X] InlineQueryResultGif
+* [X] InlineQueryResultMpeg4Gif
+* [X] InlineQueryResultVideo
+* [X] InlineQueryResultAudio
+* [X] InlineQueryResultVoice
+* [X] InlineQueryResultDocument
+* [X] InlineQueryResultLocation
+* [X] InlineQueryResultVenue
+* [X] InlineQueryResultContact
 * [X] InlineQueryResultGame
-* [ ] InlineQueryResultCachedPhoto
-* [ ] InlineQueryResultCachedGif
-* [ ] InlineQueryResultCachedMpeg4Gif
-* [ ] InlineQueryResultCachedSticker
-* [ ] InlineQueryResultCachedDocument
-* [ ] InlineQueryResultCachedVideo
-* [ ] InlineQueryResultCachedVoice
-* [ ] InlineQueryResultCachedAudio
+* [X] InlineQueryResultCachedPhoto
+* [X] InlineQueryResultCachedGif
+* [X] InlineQueryResultCachedMpeg4Gif
+* [X] InlineQueryResultCachedSticker
+* [X] InlineQueryResultCachedDocument
+* [X] InlineQueryResultCachedVideo
+* [X] InlineQueryResultCachedVoice
+* [X] InlineQueryResultCachedAudio
 
 
 # Payments
