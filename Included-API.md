@@ -26,6 +26,8 @@ This page will contain information about included API of [TelegramBotsAPI](https
 * [X] Contact
 * [X] Location
 * [X] Venue
+* [X] PollOption
+* [X] Poll
 * [X] UserProfilePhotos
 * [X] File
 * [X] ReplyKeyboardMarkup
@@ -67,6 +69,7 @@ This page will contain information about included API of [TelegramBotsAPI](https
 * [X] stopMessageLiveLocation
 * [X] sendVenue
 * [X] sendContact
+* [X] sendPoll
 * [X] sendChatAction
 * [X] getUserProfilePhotos
 * [X] getFile
@@ -97,6 +100,7 @@ This page will contain information about included API of [TelegramBotsAPI](https
 * [X] editMessageCaption
 * [X] editMessageMedia
 * [X] editMessageReplyMarkup
+* [X] stopPoll
 * [X] deleteMessage
 
 
