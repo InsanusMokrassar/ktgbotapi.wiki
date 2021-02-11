@@ -32,7 +32,7 @@ mavenCentral()
 
 As `tgbotapi_version` variable in next snippets will be used variable with next last published version:
 
-[![Download](https://api.bintray.com/packages/insanusmokrassar/TelegramBotAPI/tgbotapi/images/download.svg) ](https://bintray.com/insanusmokrassar/TelegramBotAPI/tgbotapi/_latestVersion)
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi)
 
 ###### build.gradle
 
@@ -54,7 +54,7 @@ implementation "dev.inmo:tgbotapi:$tgbotapi_version"
 
 As `tgbotapi_version` variable in next snippets will be used variable with next last published version:
 
-[![Download](https://api.bintray.com/packages/insanusmokrassar/TelegramBotAPI/tgbotapi.core/images/download.svg) ](https://bintray.com/insanusmokrassar/TelegramBotAPI/tgbotapi.core/_latestVersion)
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.core)
 
 ###### build.gradle
 
@@ -76,7 +76,7 @@ implementation "dev.inmo:tgbotapi.core:$tgbotapi_version"
 
 As `tgbotapi_version` variable in next snippets will be used variable with next last published version:
 
-[![Download](https://api.bintray.com/packages/insanusmokrassar/TelegramBotAPI/tgbotapi.extensions.api/images/download.svg) ](https://bintray.com/insanusmokrassar/TelegramBotAPI/tgbotapi.extensions.api/_latestVersion)
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.extensions.api)
 
 ###### build.gradle
 
@@ -99,7 +99,7 @@ implementation "dev.inmo:tgbotapi.extensions.api:$tgbotapi_version"
 
 As `tgbotapi_version` variable in next snippets will be used variable with next last published version:
 
-[![Download](https://api.bintray.com/packages/insanusmokrassar/TelegramBotAPI/tgbotapi.extensions.utils/images/download.svg) ](https://bintray.com/insanusmokrassar/TelegramBotAPI/tgbotapi.extensions.utils/_latestVersion)
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.extensions.utils)
 
 ###### build.gradle
 
@@ -114,6 +114,28 @@ implementation "dev.inmo:tgbotapi.extensions.utils:$tgbotapi_version"
 <dependency>
     <groupId>dev.inmo</groupId>
     <artifactId>tgbotapi.extensions.utils</artifactId>
+    <version>${tgbotapi_version}</version>
+</dependency>
+```
+
+### TelegramBotAPI Behaviour Builder
+
+As `tgbotapi_version` variable in next snippets will be used variable with next last published version:
+
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.extensions.behaviour_builder)
+
+###### build.gradle
+
+```groovy
+implementation "dev.inmo:tgbotapi.extensions.behaviour_builder:$tgbotapi_version"
+```
+
+###### pom.xml
+
+```xml
+<dependency>
+    <groupId>dev.inmo</groupId>
+    <artifactId>tgbotapi.extensions.behaviour_builder</artifactId>
     <version>${tgbotapi_version}</version>
 </dependency>
 ```
