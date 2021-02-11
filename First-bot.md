@@ -19,7 +19,7 @@ So, let's get understanding, about what is going on:
 1. `suspend fun main(vararg args: String)`:
     * `suspend` required for making of requests inside of this function. For more info you can [open official documentation](https://kotlinlang.org/docs/reference/coroutines/basics.html) for coroutins. In fact, `suspend fun main` is the same that `fun main() = runBlocking {}` from examples
 2. `val botToken = args.first()`: here we are just getting the bot token from first arguments of command line
-3. `val bot = telegramBot(botToken)` : inside of `bot` will be [RequestsExecutor](https://tgbotapi.inmo.dev/docs/com.github.insanusmokrassar.-telegram-bot-a-p-i.bot/-requests-executor/index.html) object which will be used for all requests in any project with this library
+3. `val bot = telegramBot(botToken)` : inside of `bot` will be [RequestsExecutor](https://tgbotapi.inmo.dev/docs/dev.inmo.tgbotapi.bot/-requests-executor/index.html) object which will be used for all requests in any project with this library
 4. `println(bot.getMe())`: here happens calling of [getMe](https://tgbotapi.inmo.dev/docs/com.github.insanusmokrassar.-telegram-bot-a-p-i.extensions.api.bot/get-me.html) extension
 
 As a result, we will see in the command line something like
