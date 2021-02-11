@@ -3,6 +3,7 @@ There are three projects:
 * `TelegramBotAPI Core` - project with base for all working with Telegram Bot API
 * `TelegramBotAPI API Extensions` - extension of `TelegramBotAPI` with functions for more comfortable work with Telegram Bot API
 * `TelegramBotAPI Utils Extensions` - extension of `TelegramBotAPI` with functions for extending of different things like retrieving of updates
+* `TelegramBotAPI Behaviour Builder` - subproject which allow you to use syntax like `buildBehaviour` and all related thimgs
 
 | TelegramBotAPI | Examples |
 |----------------|----------|
