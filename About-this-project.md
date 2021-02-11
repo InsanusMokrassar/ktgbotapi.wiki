@@ -87,7 +87,7 @@ kotlin {
 
 ## Ok, where should I start?
 
-![Libraries hierarchy](resources/TelegramBotAPI-libraries-hierarchy.svg)
+![Libraries hierarchy](https://github.com/InsanusMokrassar/TelegramBotAPI/blob/master/resources/TelegramBotAPI-libraries-hierarchy.svg)
 
 In most cases, the most simple way will be to implement [TelegramBotAPI](tgbotapi/README.md) - it contains
 all necessary tools for comfort usage of this library. If you want to exclude some libraries, you can implement just
