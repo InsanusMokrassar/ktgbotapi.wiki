@@ -7,7 +7,7 @@ You can simply use <a href="https://github.com/InsanusMokrassar/TelegramBotAPI-b
 <a href="https://github.com/InsanusMokrassar/TelegramBotAPI-bot_template/generate">Use template</a>) to get your copy of bot and start to code.
 <p></p>
 <b>P.S. Do not forget to look into our <a href="https://bookstack.inmo.dev/books/telegrambotapi/">minidocs</a> and
-<a href="https://tgbotapi.inmo.dev/docs/index.html">kdocs</a></b>
+<a href="https://tgbotapi.inmo.dev/index.html">kdocs</a></b>
 
 </details>
 
