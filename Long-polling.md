@@ -19,11 +19,11 @@ There are several ways to include work with long polling:
 
 ```kotlin
 val bot = telegramBot(token)
-bot.longPolling(
+bot.longPolling {
   textMessages().subscribe(scope) { // here "scope" is a CoroutineScope
     println(it) // will be printed each update from chats with messages
   }
-)
+}
 ```
 
 ### startGettingOfUpdatesByLongPolling
@@ -49,20 +49,6 @@ bot.startGettingOfUpdatesByLongPolling {
 ```
 
 The most problem here is the it is very low-level way and you should filter messages by yourself with extracting from updates. In case if you want to use more simple way, you are welcome to [startGettingFlowsUpdatesByLongPolling](#startGettingFlowsUpdatesByLongPolling) topic.
-
-### startGettingFlowsUpdatesByLongPolling
-
-Currently it is the most comfortable and easy way to get updates. Example analog for previous chapter:
-
-```kotlin
-val bot = telegramBot(token)
-val scope = CoroutineScope(Dispatchers.Default)
-bot.startGettingFlowsUpdatesByLongPolling {
-  messageFlow.onEach {
-    println(it)
-  }.launchIn(scope)
-}
-```
 
 <c><div class="callout info"><div>**Filtering of messages**</div>More info about filtering and working with `FlowsUpdatesFilter` you can get on page with [Updates filters](updates-filters#FlowsUpdatesFilter)</div></c>
 
