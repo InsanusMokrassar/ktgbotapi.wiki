@@ -77,12 +77,12 @@ implementation "dev.inmo:tgbotapi.core:$tgbotapi_version"
 
 As `tgbotapi_version` variable in next snippets will be used variable with next last published version:
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.extensions.api)
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.api/badge.svg)](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.api)
 
 ###### build.gradle
 
 ```groovy
-implementation "dev.inmo:tgbotapi.extensions.api:$tgbotapi_version"
+implementation "dev.inmo:tgbotapi.api:$tgbotapi_version"
 ```
 
 
@@ -91,7 +91,7 @@ implementation "dev.inmo:tgbotapi.extensions.api:$tgbotapi_version"
 ```xml
 <dependency>
     <groupId>dev.inmo</groupId>
-    <artifactId>tgbotapi.extensions.api</artifactId>
+    <artifactId>tgbotapi.api</artifactId>
     <version>${tgbotapi_version}</version>
 </dependency>
 ```
@@ -100,12 +100,12 @@ implementation "dev.inmo:tgbotapi.extensions.api:$tgbotapi_version"
 
 As `tgbotapi_version` variable in next snippets will be used variable with next last published version:
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.extensions.utils)
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.utils/badge.svg)](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.utils)
 
 ###### build.gradle
 
 ```groovy
-implementation "dev.inmo:tgbotapi.extensions.utils:$tgbotapi_version"
+implementation "dev.inmo:tgbotapi.utils:$tgbotapi_version"
 ```
 
 
@@ -114,7 +114,7 @@ implementation "dev.inmo:tgbotapi.extensions.utils:$tgbotapi_version"
 ```xml
 <dependency>
     <groupId>dev.inmo</groupId>
-    <artifactId>tgbotapi.extensions.utils</artifactId>
+    <artifactId>tgbotapi.utils</artifactId>
     <version>${tgbotapi_version}</version>
 </dependency>
 ```
@@ -123,12 +123,12 @@ implementation "dev.inmo:tgbotapi.extensions.utils:$tgbotapi_version"
 
 As `tgbotapi_version` variable in next snippets will be used variable with next last published version:
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.extensions.behaviour_builder)
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.behaviour_builder/badge.svg)](https://maven-badges.herokuapp.com/maven-central/dev.inmo/tgbotapi.behaviour_builder)
 
 ###### build.gradle
 
 ```groovy
-implementation "dev.inmo:tgbotapi.extensions.behaviour_builder:$tgbotapi_version"
+implementation "dev.inmo:tgbotapi.behaviour_builder:$tgbotapi_version"
 ```
 
 ###### pom.xml
@@ -136,7 +136,7 @@ implementation "dev.inmo:tgbotapi.extensions.behaviour_builder:$tgbotapi_version
 ```xml
 <dependency>
     <groupId>dev.inmo</groupId>
-    <artifactId>tgbotapi.extensions.behaviour_builder</artifactId>
+    <artifactId>tgbotapi.behaviour_builder</artifactId>
     <version>${tgbotapi_version}</version>
 </dependency>
 ```
